@@ -40,12 +40,10 @@
         "python",
         "qdrant",
         "pytorch",
-        "docker",
         "qt",
         "similaritysearch",
         "claudecode",
         "claude",
-        "githubcopilot",
         "clip",
         "git",
         "github",
@@ -64,7 +62,7 @@
       "highlights": [
         "Shipped Pen Fight 2D (C#, Unity) to **10K+ downloads and peaks of 500+ DAU and 2,500+ MAU with no paid ads**.",
         "Owned the **full SDLC from ideation to production**, through testing, bug fixes, a 22-tester closed beta and new features.",
-        "Designed a **serverless, server-authoritative economy** on Unity Cloud Code with Google Cloud auth. Architected race-safe **online multiplayer** and friend challenges on Unity Lobby and Relay, with master-follower physics."
+        "Designed a **serverless, server-authoritative economy** on Unity Cloud Code with Google Play Games sign-in. Architected race-safe **online multiplayer** and friend challenges on Unity Lobby and Relay, with master-follower physics."
       ],
       "x_tech": [
         "unity",
@@ -569,7 +567,7 @@
   "interests": [],
   "references": [],
   "x_meta": {
-    "version": "2.30.0",
+    "version": "2.30.1",
     "headlines": [
       {
         "text": "I work from problems, not tickets.",

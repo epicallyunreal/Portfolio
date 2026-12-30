@@ -1,22 +1,22 @@
 {
   "Nutan_Prabhat_CV.pdf": {
     "source": "data/cv.json",
-    "version": "2.30.0",
+    "version": "2.30.1",
     "pages": 3,
     "phone": true,
     "builtOn": "local",
-    "builtAt": "2026-11-13",
-    "inputs": "f8841208dd8af339a2b2ef88fe85c1298a46a5f346490b893c6d1e4000ff4656",
-    "sha256": "c2566c2eb3351df31dd4889cc9de7fe6ceaa358688419707067e524abb51f207"
+    "builtAt": "2026-12-29",
+    "inputs": "878960b1033c7d76cdd29e6242c3350071086a6a2544e5fb90b356abc72bffb2",
+    "sha256": "21c49215d196c18ab8a8ee11a1c71c511b4da276240ebf6cf87e6da5169c47a0"
   },
   "Nutan_Prabhat_Resume.pdf": {
     "source": "data/resume.json",
-    "version": "2.30.0",
+    "version": "2.30.1",
     "pages": 1,
     "phone": true,
     "builtOn": "local",
-    "builtAt": "2026-11-13",
-    "inputs": "39ea0d4696122211fe62b7e3b67a0bdc7573dfdc74cf27ba394288919232b345",
-    "sha256": "a15008993e4604f1694570c9bdfe4eaa83bc2bdaf0255db198f09597f38a1f7a"
+    "builtAt": "2026-12-29",
+    "inputs": "0b13806640c213b0341b2a5098d0df01e9fe9420d7c9506f125baa1999999c4b",
+    "sha256": "4969180b421e0812c479deced5016b3fadf020c1df5e12fbf103b12fbef31e25"
   }
 }
