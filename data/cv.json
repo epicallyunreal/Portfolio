@@ -98,7 +98,7 @@
       "highlights": [
         "Shipped **full-stack features in ASP.NET, C#, JavaScript and SQL**, many of them in the product-wide jQuery upgrade and localization, and used server logs for debugging production issues.",
         "Removed **data-loss risk** by refactoring delete-and-reinsert saves into differential updates in **SQL Server stored procedures**, one 4,000 lines long.",
-        "Caught **40+ would-be defects** before merge as the team's **primary code reviewer**, a role reached in just over a year, requesting changes on 25+ of 50+ PRs and helping teammates with coding and debugging.",
+        "Reviewed **50+ PRs** and suggested changes on 25+ of them to fix possible bugs and improve code quality, and helped teammates with coding and debugging.",
         "Stopped **2 to 3x query performance regressions** in localization changes from reaching release, restoring queries to within 1.2x of baseline with an index and a setting to gate the stored procedures' longer path.",
         "Designed and owned a **plug-and-play localization integration layer** that cut each module's localization time by **60%**. **One call on a module's Master page localizes that module**.",
         "Handled per-element opt-out keywords and the manual translation route through the same layer, and used async calls for provider responses on DOM load.",
@@ -573,7 +573,7 @@
   "interests": [],
   "references": [],
   "x_meta": {
-    "version": "2.30.1",
+    "version": "2.30.2",
     "headlines": [
       {
         "text": "I work from problems, not tickets.",
